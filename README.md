@@ -32,7 +32,7 @@ To load the plugin in Claude Code cloud sessions for a repository, add this to t
 }
 ```
 
-The marketplace repository is private, so the session's GitHub access must include it.
+The marketplace repository is public, so cloud sessions can read it without any extra GitHub access.
 
 ## How it fits together
 
