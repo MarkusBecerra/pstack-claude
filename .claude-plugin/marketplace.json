@@ -1,0 +1,16 @@
+{
+  "name": "pstack-claude",
+  "owner": {
+    "name": "Markus Becerra"
+  },
+  "metadata": {
+    "description": "Markus Becerra's Claude Code plugins: a native port of poteto's pstack workflow plugin."
+  },
+  "plugins": [
+    {
+      "name": "pstack",
+      "source": "./plugin",
+      "description": "A Claude Code port of poteto's pstack: rigorous agent workflows, principle skills, and playbooks, plus C++ and CMake/vcpkg guidance."
+    }
+  ]
+}

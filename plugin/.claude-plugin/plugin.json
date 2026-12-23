@@ -1,0 +1,10 @@
+{
+  "name": "pstack",
+  "version": "0.1.0",
+  "description": "A Claude Code port of poteto's pstack: go deep first, write less but higher-quality code, and run parallel agents with confidence. Adds C++ and CMake/vcpkg guidance.",
+  "author": { "name": "Markus Becerra" },
+  "homepage": "https://github.com/markusbecerra/pstack-claude",
+  "repository": "https://github.com/markusbecerra/pstack-claude",
+  "license": "MIT",
+  "keywords": ["pstack", "poteto-mode", "workflow", "principles", "subagents", "unslop", "cpp"]
+}
