@@ -81,7 +81,7 @@ swarm workers: sonnet high
 | Language | `cpp-best-practices`, `typescript-best-practices` |
 | Principles | 24 `principle-*` skills |
 
-Every skill sets `disable-model-invocation`, so nothing loads until you type it or `poteto-mode` reads it.
+Claude can start `poteto-mode` itself when a task or your instructions call for it. Every other skill sets `disable-model-invocation`, so it loads only when you type it or `poteto-mode` reads it.
 
 ## Development
 

@@ -33,7 +33,7 @@ Check the state that changes the answer, and mention it only when it does:
 2. Optionally, override per-role models in `~/.claude/rules/pstack-models.md`, in the shape [`models.md`](../poteto-mode/references/models.md) shows.
 3. Start a real task with `/pstack:poteto-mode`, a goal, and a check that can pass or fail.
 
-Installing changes nothing until the user invokes a skill. Every pstack skill sets `disable-model-invocation`, so it loads only when typed or when `/pstack:poteto-mode` reads it. Offer to word their first prompt with them, per [`references/prompting.md`](references/prompting.md).
+Claude can start `/pstack:poteto-mode` itself when a task or the user's instructions call for it. Every other pstack skill sets `disable-model-invocation`, so it loads only when typed or when `/pstack:poteto-mode` reads it. Offer to word their first prompt with them, per [`references/prompting.md`](references/prompting.md).
 
 If cost is the worry, say where the tokens go and how to spend fewer. pstack spends extra tokens on subagents and review panels. Lower the efforts in `~/.claude/rules/pstack-models.md`, move roles to `sonnet`, or set a role to `inherit` so it runs on the session model. A shorter panel list runs fewer subagents, one for each entry. Save `/pstack:poteto-mode` for work that needs rigor.
 
@@ -118,7 +118,7 @@ Principles are one-rule skills that `/pstack:poteto-mode` reads and cites in its
 | A question got treated as the next step of the last task | Say "new task", or say the turn doesn't need the mode. |
 | A new model choice had no effect | `~/.claude/rules/` loads at session start. Start a new session. |
 | Runs cost more than expected | See the cost paragraph under Get set up. |
-| A skill didn't load on its own | pstack skills load only when typed or when `/pstack:poteto-mode` reads them. |
+| A skill didn't load on its own | Only `/pstack:poteto-mode` can load on its own. The others load when typed or when `/pstack:poteto-mode` reads them. |
 | Parallel agents overwrote each other | Give each agent `isolation: "worktree"`. |
 | An overnight run moved but finished nothing | `/loop` needs a check that can pass or fail, not a duration. |
 | The reply claims success from a green build | Ask for the real command, flow, stored value, or profile. That's the prove-it-works principle. |
